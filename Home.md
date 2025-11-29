@@ -2,6 +2,7 @@
 
 ### Feedback from G2 presentation
 - Revise PCA for clarity to non-expert
+  - Possibly experiment different dimensionality reduction methods, that consider all variables equally
 - Search feature by amenity
 - Comparison of model suggestion before and after (each?) rating (ideally toggle that would allow, for each VIS or a group of VIS, to see how they would become after rating)
 - Improve Explainability and replace horizontal barchart (appropriate for the past regression model, but not a content-based recommender)
