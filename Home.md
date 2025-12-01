@@ -13,6 +13,8 @@
 - Improve Map visualisation
 	- Change clustering to just show all listings, with extra detail on zoom
 	- More meaningful heatmap
+- Create default landing to top 5 distinct listings
+        - Backend route "/initial-sample"
 
 ### Feedback from Expert
 ***MISSING***
