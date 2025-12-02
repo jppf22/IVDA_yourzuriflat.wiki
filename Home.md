@@ -17,7 +17,14 @@
         - Backend route "/initial-sample"
 
 ### Feedback from Expert
-***MISSING***
+- Make a clear intuitive initial part to jump-start recommender
+- Use UMAP instead of PCA (Include detailed explanation of why)
+ - Run Topic-Modelling on top to group (?)
+- Radar Chart instead of Starchart
+- Yet again, clearer model explanation VIS (based on previous feedback, should be a different one entirely)
+- Make selections on MAP automatically lead to the other view
+
+
 
 ### Feedback from Professor
 ***MISSING***
