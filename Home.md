@@ -24,10 +24,11 @@
 - Yet again, clearer model explanation VIS (based on previous feedback, should be a different one entirely)
 - Make selections on MAP automatically lead to the other view
 
-
-
 ### Feedback from Professor
-***MISSING***
+- Non-linear Dimensionality reduction
+- PCA/Scatter: sub-selection and full dataset side-by-side
+- Compact UI to be able to see everything in one page, potentially expanding-on-demand for more detail/features
+- Draw top-5 always last, so they show on top of greyed out (map and PCA)
 
 ### Infered Feedback from us
 - Try to condense UI more, so more stuff is visible at the same time
