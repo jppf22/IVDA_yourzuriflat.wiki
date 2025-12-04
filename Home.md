@@ -32,6 +32,7 @@
 
 ### Infered Feedback from us
 - Try to condense UI more, so more stuff is visible at the same time
+- Normalization on the Star Chart currently has issues visually (with 0 for example), might want to consider using parallel coordinates instead for comparison
 
 ## Tasks
 - Fix/Add all features from feedback
